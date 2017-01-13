@@ -3,9 +3,14 @@ Here is a list of operating systems the Agent has been tested on, and where it w
 The Agent is also only tested on NTFS drives but nevertheless it fully works on FAT, FAT32 and ReFS.
 
 Agent requirements:
-* Windows NT 4.0 with SP3 or above. 
+* Windows NT 4.0 with SP6a or above. 
 * 486 or higher (for your sake however, make it a Pentium 2 at absolute minimum)
 * 64 MB of RAM (probably should use 128 MB.)
+
+Recommended: 
+* Windows XP SP2 or above.
+* -cpu host (KVM) OR -cpu core2duo (Non-KVM)
+* 256 MB of RAM
 
 # Microsoft Windows
 ## Windows 1.00 - Windows 3.0
@@ -24,7 +29,7 @@ Agent has several API calls not present in Windows NT 3.1, 3.5 and 3.51, and thu
 ## Windows NT 4 
 Working: **PARTIALLY**
 
-Use standard ports (Virtio won't work). Minimal of SP3 required; RTM, SP1, and SP2 MIGHT work if you update the DLLs present but don't hold your breath. Loader runs on Workstation but Server/Advanced Server/Terminal Workstation should work also. Won't work on any MIPS/Alpha/PPC versions 
+Use standard ports (Virtio won't work). It does seem to run on SP3 but I've had mixed results. Use SP6 (the latest service pack). RTM, SP1, and SP2 MIGHT work if you update the DLLs but don't hold your breath. Loader only tested on Workstation but Server/Advanced Server/Terminal Workstation should work also. Won't work on any MIPS/Alpha/PPC versions 
 
 ## Windows 95
 Working: **?**
