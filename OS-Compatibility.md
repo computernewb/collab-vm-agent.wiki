@@ -220,4 +220,10 @@ While the loader DOES run on ReactOS, the loader seems to freeze up and never co
 
 Working: **YES**
 
-The greatest version of Windows XP ever created. Node 2 runs this OS. You can use Virtio ports or standard ports. 
+The greatest version of Windows XP ever created. Node 2 runs this OS. You can use Virtio ports or standard ports.
+
+## Windows Preinstallation Environment (PE)
+
+Working: **PARTIALLY**
+
+Yes, the Loader runs on Windows PE. I really don't recommend it though as when PE runs out of memory it tends to behave rather weirdly. I've also had the loader crash randomly for no apparent reason under it.
