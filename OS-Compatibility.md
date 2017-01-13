@@ -19,7 +19,7 @@ Windows 3.1 compatibility has been thought of, but will more likely than not nev
 ## Windows NT 3.1-3.51
 Working: **NO**
 
-Agent has several API calls not present in Windows NT 3.1 and 3.51, and thus cannot be supported (and probably never will be, unless someone adds compatibility to this OS). 
+Agent has several API calls not present in Windows NT 3.1, 3.5 and 3.51, and thus cannot be supported (and probably never will be, unless someone adds compatibility to this OS). 
 
 ## Windows NT 4 
 Working: **PARTIALLY**
