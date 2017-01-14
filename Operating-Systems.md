@@ -182,6 +182,12 @@ Working: **YES**
 
 You can use Virtio serial ports on all versions but you can use standard serial ports also. Windows 10 is also fully supported, and it works great. Tested Windows 10 Anniversary Update but previous unupdated versions are known to work. Only tested on Pro but should also work on Home and Enterprise. **NOTE:** Make sure to disable UAC (or UAC will prompt permission to run the agent loader).
 
+## Windows Server 2016 
+
+Working: **YES**
+
+Oddly I've had the loader crash on this OS for no reason, but it only happened once so I'm not sure if it was actually a loader or the VM being weird. Nonetheless it runs absolutely fine and is fully supported by the Agent.
+
 # Other operating systems
 
 Non-Windows operating systems are NOT officially supported, nevertheless they will be listed here. Some variants of Windows are also listed.
