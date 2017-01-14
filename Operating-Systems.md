@@ -18,6 +18,8 @@ Recommended:
 ## Windows 1.00 - Windows 3.0
 Working: **Are you serious?**
 
+Unless somebody adds compatibility to this themselves, these operating systems will never be supported.
+
 ## Windows 3.1
 Working: **NO**
 
