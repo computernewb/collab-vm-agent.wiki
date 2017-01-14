@@ -12,6 +12,8 @@ Recommended:
 * -cpu host (KVM) OR -cpu core2duo (Non-KVM)
 * 256 MB of RAM
 
+**Compatible with**: Windows 2000 Release to Manufacturing (December 15, 1999) - Windows Server 2016 (October 12, 2016)
+
 # Microsoft Windows
 ## Windows 1.00 - Windows 3.0
 Working: **Are you serious?**
@@ -187,8 +189,6 @@ You can use Virtio serial ports on all versions but you can use standard serial 
 Working: **YES**
 
 Oddly I've had the loader crash on this OS for no reason, but it only happened once so I'm not sure if it was actually a loader or the VM being weird. Nonetheless it runs absolutely fine and is fully supported by the Agent.
-
-**Compatible with**: Windows 2000 Release to Manufacturing (December 15, 1999) - Windows Server 2016 (October 12, 2016)
 
 # Other operating systems
 
