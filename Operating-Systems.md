@@ -182,21 +182,15 @@ Working: **YES**
 
 You can use Virtio serial ports on all versions but you can use standard serial ports also. Windows 10 is also fully supported, and it works great. Tested Windows 10 Anniversary Update but previous unupdated versions are known to work. Only tested on Pro but should also work on Home and Enterprise. **NOTE:** Make sure to disable UAC (or UAC will prompt permission to run the agent loader).
 
-## Windows 10
-
-Working: **YES**
-
-You can use Virtio serial ports on all versions but you can use standard serial ports also. Windows 10 is also fully supported, and it works great.  **NOTE:** Make sure to disable UAC (or UAC will prompt permission to run the agent loader).
-
 # Other operating systems
 
-Non-Windows operating systems are NOT officially supported, nevertheless they will be listed here.
+Non-Windows operating systems are NOT officially supported, nevertheless they will be listed here. Some variants of Windows are also listed.
 
 ## MicroXP
 
 Working: **YES**
 
-If you want a very minimal Node, choose this one! You can use Virtio ports or standard ports.
+If you want a very minimal OS that the loader will work on, choose this one. You can use Virtio ports or standard ports.
 
 ## Linux
 
