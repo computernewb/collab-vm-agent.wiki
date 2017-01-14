@@ -12,7 +12,7 @@ Recommended:
 * -cpu host (KVM) OR -cpu core2duo (Non-KVM)
 * 256 MB of RAM
 
-**Compatible with**: Windows 2000 Release to Manufacturing (December 15, 1999) - Windows Server 2016 (October 12, 2016)
+**Compatible with**: Windows 2000 RTM (December 15, 1999) - Windows Server 2016 RTM (October 12, 2016)
 
 # Microsoft Windows
 ## Windows 1.00 - Windows 3.0
