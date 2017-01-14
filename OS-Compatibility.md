@@ -3,7 +3,7 @@ Here is a list of operating systems the Agent has been tested on, and where it w
 The Agent is also only tested on NTFS drives but nevertheless it fully works on FAT, FAT32 and ReFS.
 
 Agent requirements:
-* Windows NT 4.0 with SP6a or above. 
+* Windows 2000 RTM or above. 
 * 486 or higher (for your sake however, make it a Pentium 2 at absolute minimum)
 * 64 MB of RAM (probably should use 128 MB.)
 
@@ -27,9 +27,9 @@ Working: **NO**
 Agent has several API calls not present in Windows NT 3.1, 3.5 and 3.51, and thus cannot be supported (and probably never will be, unless someone adds compatibility to this OS). 
 
 ## Windows NT 4 
-Working: **PARTIALLY**
+Working: **NO**
 
-Use standard ports (Virtio won't work). It does seem to run on SP3 but I've had mixed results. Use SP6 (the latest service pack). RTM, SP1, and SP2 MIGHT work if you update the DLLs but don't hold your breath. Loader only tested on Workstation but Server/Advanced Server/Terminal Workstation should work also. Won't work on any MIPS/Alpha/PPC versions 
+Few missing API calls but it might be supported in the future, as the changes needed look minimal.
 
 ## Windows 95
 Working: **?**
@@ -208,7 +208,7 @@ The Loader is coded in Pure Win32 API and thus cannot actually be ported to Linu
 
 Working: **PARTIALLY**
 
-The loader DOES run and work on ReactOS; but it is VERY crashy and quite unstable. The upload file button doesn't always appear and the heartbeat sometimes randomly fails causing random resets. The loader also occasionally causes ReactOS to lockup or BSOD. Virtio serial ports won't work; use Standard ports. Loader WILL run on ReactOS 0.3, but for your own sake use ReactOS 0.4. We do not recommend this.
+The loader DOES run and work on ReactOS; but it is VERY crashy and quite unstable. The upload file button doesn't always appear and the heartbeat sometimes randomly fails causing random resets. The loader also occasionally causes ReactOS to lock up or BSOD. Virtio serial ports won't work; use standard ports. Loader WILL run on ReactOS 0.3, but we highly recommend using ReactOS 0.4. ReactOS isn't supported by the agent at this time, due to high instability, but might be in the future.
 
 ## Wine
 
