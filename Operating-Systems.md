@@ -227,3 +227,36 @@ The greatest version of Windows XP ever created. Node 2 runs this OS. You can us
 Working: **PARTIALLY**
 
 Yes, the Loader runs on Windows PE. I really don't recommend it though as when PE runs out of memory it tends to behave rather weirdly. I've also had the loader crash randomly for no apparent reason under it.
+
+## Betas
+Betas aren't officially supported but they'll be listed here anyway.
+
+## Windows NT 5
+
+Working: **?**
+
+Untested.
+
+## Windows "Neptune"
+
+Working: **?**
+
+Untested. Since it's based on Win2000 RTM, it might work(?)
+
+## Windows Whistler
+
+Working: **PARTIALLY**
+
+Some builds it works, some it won't. I've had much better luck with later builds.  Use standard ports.
+
+## Windows Longhorn
+
+Working: **YES**
+
+Seems to work on both the early Longhorn and the rebooted Longhorn builds. 
+
+## Windows 7 Beta
+
+Working: **YES**
+
+Seems to work alright on Build 6780 and 7000. Since it works on these builds and Vista in general I don't see why it wouldn't work on earlier versions, but your mileage may vary. 
