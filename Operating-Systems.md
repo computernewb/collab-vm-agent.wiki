@@ -188,6 +188,8 @@ Working: **YES**
 
 Oddly I've had the loader crash on this OS for no reason, but it only happened once so I'm not sure if it was actually a loader or the VM being weird. Nonetheless it runs absolutely fine and is fully supported by the Agent.
 
+**Compatible with**: Windows 2000 Release to Manufacturing (December 15, 1999) - Windows Server 2016 (October 12, 2016)
+
 # Other operating systems
 
 Non-Windows operating systems are NOT officially supported, nevertheless they will be listed here. Some variants of Windows are also listed.
