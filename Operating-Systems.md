@@ -41,9 +41,9 @@ Working: **?**
 Untested.
 
 ## Windows 98/98 SE
-Working: **?**
+Working: **Possibly**
 
-Untested, should work though.
+Haven't tested file uploading yet but the loader runs and stays open on Windows 98 First Edition. Windows 98 SE but if 98 FE works I can't imagine why SE wouldn't.
 
 ## Windows 2000
 Working: **YES**
